@@ -1,13 +1,13 @@
 {
   "product": "omega-pos-desktop",
-  "latestVersion": "1.2.7",
+  "latestVersion": "1.2.6",
   "downloadUrl": "https://github.com/jhony-cyber/omega-pos-desktop-releases/releases/latest",
-  "releaseNotesUrl": "https://github.com/jhony-cyber/omega-pos-desktop-releases/releases/tag/v1.2.7",
+  "releaseNotesUrl": "https://github.com/jhony-cyber/omega-pos-desktop-releases/releases/tag/v1.2.6",
   "mandatory": false,
   "publishedAt": "2026-07-04",
   "notes": [
-    "Correcciones de estabilidad",
-    "Mejoras visuales del POS",
+    "Instalador Windows listo",
+    "Empaquetado desktop verificado",
     "Preparado para futuras actualizaciones"
   ]
 }
